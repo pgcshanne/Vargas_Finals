@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Dashboard | Cashg</title>
+  <link rel="stylesheet" href="homedash.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+  <header class="header">
+    <div class="menu-icon">&#9776;</div>
+    <div class="app-name">Cashg.</div>
+  </header>
+
+
+  <section class="page-title">
+    <h1>SET-UP BUDGET</h1>
+  </section>
+
+ 
+  <main class="form-container">
+    <div class="form-group">
+      <select>
+        <option>Select Category</option>
+        <option>Food</option>
+        <option>Transport</option>
+        <option>Shopping</option>
+      </select>
+      <button class="add-category">Add Category ➕</button>
+    </div>
+
+    <div class="form-group">
+      <label for="amount">Set Budget Amount</label>
+      <input type="number" id="amount" placeholder="₱0.00" />
+    </div>
+
+    <div class="form-group">
+      <label for="time-range">Time Range</label>
+      <select id="time-range">
+        <option>Weekly</option>
+        <option>Monthly</option>
+        <option>Yearly</option>
+      </select>
+    </div>
+  </main>
+
+
+  <section class="chart-container">
+    <h2>Categories</h2>
+    <img src="Group 3.png" alt="Pie Chart">
+  </section>
+
+ 
+  <footer class="bottom-nav">
+    <div>📁</div>
+    <div>💳</div>
+    <div class="active-tab">☰</div>
+    <div>🔔</div>
+    <div>⚙️</div>
+  </footer>
+
+</body>
+</html>

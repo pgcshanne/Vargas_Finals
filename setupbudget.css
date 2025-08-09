@@ -1,0 +1,118 @@
+
+
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fffaf5;
+}
+
+
+.header {
+  background-color: #f7951e;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.menu-icon {
+  font-size: 1.5rem;
+  color: black;
+}
+
+.profile-section {
+  text-align: center;
+}
+
+.profile-section h1 {
+  margin: 0.3rem 0 0 0;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.profile-pic {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+
+.main-container {
+  padding: 1rem;
+}
+
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  background-color: #f7951e;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.button-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  font-weight: 600;
+  color: #333;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.stats-grid {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.stat-card {
+  flex: 1;
+  background-color: #d6f0f4;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.balance h3 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.balance p {
+  margin: 0.5rem 0 0 0;
+  font-size: 0.9rem;
+}
+
+.categories img {
+  margin-top: 0.5rem;
+  width: 80px;
+  height: 80px;
+}
+
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #f7951e;
+  display: flex;
+  justify-content: space-around;
+  padding: 0.8rem 0;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.active-tab {
+  background-color: black;
+  padding: 0.4rem;
+  border-radius: 6px;
+}
